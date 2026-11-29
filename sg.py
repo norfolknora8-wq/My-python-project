@@ -2,7 +2,7 @@ import random
 
 secret = random.randint(1 , 50)
 tries = 0
-print("I'm thinking f a number between  1 and 50..")
+print("I'm thinking of a number between  1 and 50..")
 
 while True:
     guess = int(input("your guess: "))
